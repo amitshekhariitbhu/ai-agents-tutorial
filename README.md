@@ -1822,6 +1822,29 @@ Let's get started: [How do guardrails keep a voice agent safe on live calls?](ht
 
 ---
 
+## How do you scale a voice AI agent to thousands of concurrent calls?
+
+In this blog, we will learn about how we scale a voice AI agent to thousands of concurrent calls. We will also see why a voice call is different from a normal web request, how one worker handles a few calls, how a dispatcher sends each new call to the right worker, how we add and remove workers without dropping live calls, why the STT, LLM, and TTS services often become the limit, and how we test the whole system before real users arrive.
+
+We will cover the following:
+
+- What are concurrent calls?
+- Why is a voice call different from a web request?
+- The building block: a worker
+- How many calls can one worker handle?
+- The dispatcher: sending each call to the right worker
+- Scaling the workers up and down
+- Removing a worker without dropping live calls
+- The limits of STT, LLM, and TTS
+- Phone lines also have a limit
+- Keeping the call state outside the worker
+- Running in more than one region
+- Load testing before real users arrive
+
+Let's get started: [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
+
+---
+
 ## More blogs and videos coming soon!
 
 ### License
