@@ -726,6 +726,27 @@ Let's get started: [How do silence-based and model-based turn detection differ?]
 
 ---
 
+## How does Voice Activity Projection (VAP) predict who speaks next?
+
+In this blog, we will learn about how Voice Activity Projection (VAP) predicts who speaks next. We will also see why turn-taking is hard for a voice AI, why waiting for silence is not enough, how VAP turns the future into 256 patterns, how the model is built and trained without any human labels, how those patterns become decisions like "speak now" or "keep listening", and where it works well and where it fails.
+
+We will cover the following:
+
+- The problem of turn-taking
+- Why waiting for silence is not enough
+- What is Voice Activity Projection?
+- How VAP describes the future
+- The 256 possible futures
+- How the VAP model is built
+- How VAP is trained without labels
+- From predictions to decisions
+- A step-by-step example
+- Where VAP works well and where it fails
+
+Let's get started: [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
+
+---
+
 ## How does dynamic endpointing adapt to how fast a user talks?
 
 In this blog, we will learn about how dynamic endpointing adapts to how fast a user talks. We will also see what endpointing is, why a fixed silence timer fails for fast and slow talkers, how the system learns the pauses of a user and turns them into a waiting time, how the meaning of the sentence changes that waiting time, and where it works well and where it fails.
