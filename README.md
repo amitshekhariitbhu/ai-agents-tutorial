@@ -379,6 +379,28 @@ Let's get started: [How AI Agents Communicate](https://outcomeschool.com/blog/ho
 
 ---
 
+## How does the Agent-to-Agent (A2A) Protocol work?
+
+In this blog, we will learn about how the Agent-to-Agent (A2A) Protocol works. We will also see why agents from different companies need a common language, how an agent describes itself with an Agent Card, how one agent sends work to another as a Task, how long-running work is handled with streaming and push notifications, how A2A is different from MCP, and where it works well and where it fails.
+
+We will cover the following:
+
+- The problem: agents cannot talk to each other
+- What is the A2A Protocol?
+- The two roles: client agent and remote agent
+- Step 1: Discovery with the Agent Card
+- Step 2: Sending a message
+- Step 3: Tasks and their life cycle
+- Messages, Parts, and Artifacts
+- Handling long-running work
+- A complete example from start to finish
+- A2A vs MCP
+- Where A2A works well and where it fails
+
+Let's get started: [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
+
+---
+
 ## How do Computer-Use Agents work?
 
 In this blog, we will learn about how computer-use agents work.
