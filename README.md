@@ -1105,6 +1105,28 @@ Let's get started: [How does a voice agent add its own backchannels like "okay" 
 
 ---
 
+## How does a full-duplex model learn to stay silent?
+
+In this blog, we will learn about how a full-duplex model learns to stay silent. We will also see what full-duplex means, why staying silent is hard for a model that is always running, how silence becomes something the model can output, how two-channel conversation data teaches it when to be quiet, how state tokens make the decision explicit, and where this works well and where it fails.
+
+We will cover the following:
+
+- What is a full-duplex model?
+- The problem: a model that never stops running
+- Silence as an output
+- Two streams: one for listening, one for speaking
+- How the training data teaches silence
+- Which steps the model is graded on
+- The balance problem: too much silence
+- State tokens: making the decision explicit
+- Pauses, backchannels, and noise
+- How we check if the model stays silent at the right time
+- Where it works well and where it fails
+
+Let's get started: [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
+
+---
+
 ## How do you build a latency budget for a voice AI agent?
 
 In this blog, we will learn about how to build a latency budget for a voice AI agent, a plan that splits the total waiting time for a reply into smaller pieces, one for each step of the agent. We will also see why a voice AI agent needs one, how to pick the total target and split it across every stage, how to measure the real numbers and cut the biggest delays first, how streaming and tool calls change the budget, and what trade-off we must accept.
