@@ -769,6 +769,28 @@ Let's get started: [How does Voice Activity Projection (VAP) predict who speaks 
 
 ---
 
+## How do you train a turn detection model on conversation data?
+
+In this blog, we will learn about how to train a turn detection model on conversation data. We will also see why waiting for silence is not enough, how we turn real conversations into "finished" and "not finished" examples, what the model sees as input, how the training works step by step, how we measure the model, and how it is used in a real voice AI.
+
+We will cover the following:
+
+- What is turn detection?
+- Why waiting for silence is not enough
+- What does the model learn to predict?
+- Collecting conversation data
+- Creating "finished" examples
+- Creating "not finished" examples
+- Adding context from the previous turn
+- Choosing the input: text or audio
+- Training the model
+- Picking the threshold and measuring the model
+- How the trained model is used in a voice AI
+
+Let's get started: [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
+
+---
+
 ## How does dynamic endpointing adapt to how fast a user talks?
 
 In this blog, we will learn about how dynamic endpointing adapts to how fast a user talks. We will also see what endpointing is, why a fixed silence timer fails for fast and slow talkers, how the system learns the pauses of a user and turns them into a waiting time, how the meaning of the sentence changes that waiting time, and where it works well and where it fails.
