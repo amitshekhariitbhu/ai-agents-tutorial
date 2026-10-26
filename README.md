@@ -1169,6 +1169,26 @@ Let's get started: [How does GRPO reinforcement learning improve a full-duplex s
 
 ---
 
+## How do you benchmark a full-duplex speech model?
+
+In this blog, we will learn about how we benchmark a full-duplex speech model. We will also see why normal turn-based tests do not work for it, how the test feeds audio into the model, the four behaviors we check, how each behavior is turned into a number, and where this kind of benchmark works well and where it falls short.
+
+We will cover the following:
+
+- What is a full-duplex speech model?
+- Why normal tests do not work
+- The core idea of the benchmark
+- Behavior 1: Pause Handling
+- Behavior 2: Backchanneling
+- Behavior 3: Smooth Turn-Taking
+- Behavior 4: User Interruption
+- Turning behavior into numbers
+- Where this benchmark works well and where it falls short
+
+Let's get started: [How do you benchmark a full-duplex speech model?](https://outcomeschool.com/blog/full-duplex-model-benchmarks)
+
+---
+
 ## How do you build a latency budget for a voice AI agent?
 
 In this blog, we will learn about how to build a latency budget for a voice AI agent, a plan that splits the total waiting time for a reply into smaller pieces, one for each step of the agent. We will also see why a voice AI agent needs one, how to pick the total target and split it across every stage, how to measure the real numbers and cut the biggest delays first, how streaming and tool calls change the budget, and what trade-off we must accept.
