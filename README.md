@@ -1845,6 +1845,29 @@ Let's get started: [How do you scale a voice AI agent to thousands of concurrent
 
 ---
 
+## What drives the cost per minute of a voice AI agent?
+
+In this blog, we will learn about what drives the cost per minute of a voice AI agent. We will also see how a voice AI agent handles one call, how the five parts are charged and added up for one minute, why a longer call costs more per minute, which hidden things add to the bill, how speech-to-speech models are charged, and how to reduce the cost per minute.
+
+We will cover the following:
+
+- What is the cost per minute of a voice AI agent?
+- How does a voice AI agent handle a call?
+- Cost 1: The phone line
+- Cost 2: Speech-to-Text
+- Cost 3: The LLM
+- Cost 4: Text-to-Speech
+- Cost 5: Orchestration and hosting
+- How much does one minute cost?
+- Why does a longer call cost more per minute?
+- The hidden drivers of cost
+- What about speech-to-speech models?
+- How to reduce the cost per minute
+
+Let's get started: [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
+
+---
+
 ## More blogs and videos coming soon!
 
 ### License
