@@ -1802,6 +1802,26 @@ Let's get started: [How do you debug a bad voice agent call with traces and reco
 
 ---
 
+## How do guardrails keep a voice agent safe on live calls?
+
+In this blog, we will learn about how guardrails keep a voice agent safe on live calls. We will also see why a live call is harder to protect than a chat, where the guardrails sit in the voice pipeline, how input, output, and action guardrails work, how they stay fast enough for a real conversation, and what the agent does when a guardrail stops something.
+
+We will cover the following:
+
+- What are guardrails in a voice agent?
+- Why is a live call harder to protect?
+- Where do guardrails sit in the voice pipeline?
+- Input guardrails
+- Output guardrails
+- Action guardrails
+- How do guardrails stay fast?
+- What happens when a guardrail stops something?
+- Guardrails in code
+
+Let's get started: [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
+
+---
+
 ## More blogs and videos coming soon!
 
 ### License
