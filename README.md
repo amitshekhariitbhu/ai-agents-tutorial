@@ -1127,6 +1127,26 @@ Let's get started: [How does a full-duplex model learn to stay silent?](https://
 
 ---
 
+## How do speech models predict backchannels like "mm-hmm"?
+
+In this blog, we will learn about how speech models predict backchannels like "mm-hmm". We will also see what a backchannel is, why a voice assistant needs it, which clues in our voice signal a backchannel moment, how a model learns from real conversations by predicting who will speak next, how it decides the right moment and the right sound, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is a backchannel?
+- Why does a voice assistant need backchannels?
+- The difference between a backchannel and taking the turn
+- The clues hidden in a speaker's voice
+- How a model learns from real conversations
+- Predicting the future of the conversation
+- Deciding when and what to say
+- How full-duplex models learn backchannels
+- Where it works well and where it fails
+
+Let's get started: [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
+
+---
+
 ## How do you build a latency budget for a voice AI agent?
 
 In this blog, we will learn about how to build a latency budget for a voice AI agent, a plan that splits the total waiting time for a reply into smaller pieces, one for each step of the agent. We will also see why a voice AI agent needs one, how to pick the total target and split it across every stage, how to measure the real numbers and cut the biggest delays first, how streaming and tool calls change the budget, and what trade-off we must accept.
