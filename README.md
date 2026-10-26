@@ -1759,6 +1759,28 @@ Let's get started: [How do simulated callers test a voice agent automatically?](
 
 ---
 
+## What metrics matter for a production voice agent?
+
+In this blog, we will learn about what metrics matter for a production voice agent. We will also see why one number is never enough, how we measure latency with percentiles, how word error rate tells us how well the agent hears, how we measure turn-taking, answer quality, and voice quality, which business, reliability, and cost metrics tell us whether the caller got their work done, and how we collect all of them from every call.
+
+We will cover the following:
+
+- What is a production voice agent?
+- Why one number is not enough
+- Latency metrics
+- Why we use percentiles instead of the average
+- Speech recognition metrics
+- Turn-taking and interruption metrics
+- Answer quality metrics
+- Voice quality metrics
+- Business outcome metrics
+- Reliability and cost metrics
+- How we collect these metrics
+
+Let's get started: [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
+
+---
+
 ## More blogs and videos coming soon!
 
 ### License
