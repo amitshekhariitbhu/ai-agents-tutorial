@@ -1781,6 +1781,27 @@ Let's get started: [What metrics matter for a production voice agent?](https://o
 
 ---
 
+## How do you debug a bad voice agent call with traces and recordings?
+
+In this blog, we will learn about how to debug a bad voice agent call with traces and recordings. We will also see what makes a call bad, what a recording and a trace are, what we must save at each step and how to add it in code, how to line up the recording with the trace, how to find the real cause of common bad calls, and how to turn a bad call into a test so that it does not happen again.
+
+We will cover the following:
+
+- What is a bad voice agent call?
+- Why is debugging a voice agent hard?
+- What is a call recording?
+- What is a trace?
+- What must we save in each step?
+- How do we add tracing in code?
+- How do we line up the recording with the trace?
+- Step-by-step debugging of a bad call
+- Common bad calls and what the trace shows
+- Turning a bad call into a test
+
+Let's get started: [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
+
+---
+
 ## More blogs and videos coming soon!
 
 ### License
