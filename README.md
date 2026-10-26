@@ -1147,6 +1147,28 @@ Let's get started: [How do speech models predict backchannels like "mm-hmm"?](ht
 
 ---
 
+## How does GRPO reinforcement learning improve a full-duplex speech model?
+
+In this blog, we will learn about how GRPO reinforcement learning improves a full-duplex speech model. We will also see why normal training is not enough for timing, how GRPO compares a group of tries instead of judging each one alone, how simple timing rules become a reward, why plain GRPO damages the words the model says, how separating "when to speak" from "what to say" fixes it, and where this works well and where it fails.
+
+We will cover the following:
+
+- What is a full-duplex speech model?
+- Why normal training is not enough
+- What is reinforcement learning?
+- What is GRPO?
+- How GRPO works step by step
+- Turning good timing into a reward
+- The problem with plain GRPO
+- Separating when to speak from what to say
+- Staying close to the original model
+- What improves and what it costs
+- Where it works well and where it fails
+
+Let's get started: [How does GRPO reinforcement learning improve a full-duplex speech model?](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models)
+
+---
+
 ## How do you build a latency budget for a voice AI agent?
 
 In this blog, we will learn about how to build a latency budget for a voice AI agent, a plan that splits the total waiting time for a reply into smaller pieces, one for each step of the agent. We will also see why a voice AI agent needs one, how to pick the total target and split it across every stage, how to measure the real numbers and cut the biggest delays first, how streaming and tool calls change the budget, and what trade-off we must accept.
