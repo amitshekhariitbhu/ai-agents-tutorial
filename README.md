@@ -533,6 +533,25 @@ Let's get started: [How do Human-in-the-Loop agents work?](https://outcomeschool
 
 ---
 
+## How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained
+
+In this blog, we will learn about how we secure AI Agents. We will also see what an AI Agent is and why it creates new security risks, what prompt injection is, how tool poisoning hides attacks inside tool descriptions, how least privilege and sandboxing limit the damage, when to ask a human for approval, and how all these defenses work together.
+
+We will cover the following:
+
+- What is an AI Agent?
+- Why do agents create new security risks?
+- What is prompt injection?
+- What is tool poisoning?
+- What is least privilege?
+- What is sandboxing?
+- Human approval for risky actions
+- Putting it all together
+
+Let's get started: [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
+
+---
+
 ## Harness Engineering in AI
 
 In this blog, we will learn about Harness Engineering in AI. We will understand what a harness is, why we need it, and how it is used in AI Agents and evaluation systems.
