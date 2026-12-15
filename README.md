@@ -33,6 +33,23 @@ Let's get started: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning,
 
 ---
 
+## What is Agentic AI? Agentic AI vs Generative AI Explained
+
+In this blog, we will learn about Agentic AI. We will also see what Generative AI is, the loop that every AI Agent follows, a step-by-step example of an agent booking a flight, how Agentic AI differs from Generative AI, and when to use which one.
+
+We will cover the following:
+
+- What is Generative AI?
+- What is Agentic AI?
+- How does Agentic AI work?
+- An example: booking a flight
+- Agentic AI vs Generative AI
+- When to use which one?
+
+Let's get started: [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
+
+---
+
 ## AI Agent Explained
 
 In this blog, we will learn about the AI Agent - what it is, how it is different from a plain LLM, its five core parts, how it works end to end, the main types, and when to use one.
