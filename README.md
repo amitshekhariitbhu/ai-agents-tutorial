@@ -347,6 +347,23 @@ Let's get started: [What is MCP (Model Context Protocol)?](https://outcomeschool
 
 ---
 
+## MCP vs API
+
+In this blog, we will learn about MCP vs API. We will also see what an API is, what MCP is, why we need MCP when we already have APIs, how an MCP server wraps an API with code, how MCP and API differ from each other, and when to use which one.
+
+We will cover the following:
+
+- What is an API?
+- What is MCP?
+- Why do we need MCP when we already have APIs?
+- How does MCP work with an API?
+- MCP vs API
+- When to use which one?
+
+Let's get started: [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
+
+---
+
 ## AI Orchestration
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from AI Agents, and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
