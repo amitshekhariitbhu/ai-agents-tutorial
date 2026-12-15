@@ -72,6 +72,24 @@ Let's get started: [AI Agent Explained](https://outcomeschool.com/blog/ai-agent)
 
 ---
 
+## LLM vs AI Agent
+
+In this blog, we will learn about LLM vs AI Agent. We will also see what an LLM cannot do on its own, what an AI Agent is, what turns an LLM into an AI Agent, how an agent completes a task step by step, how they differ, and when to use which one.
+
+We will cover the following:
+
+- What is an LLM?
+- What can an LLM not do on its own?
+- What is an AI Agent?
+- What turns an LLM into an AI Agent?
+- How does an AI Agent complete a task?
+- LLM vs AI Agent
+- When to use which one?
+
+Let's get started: [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
+
+---
+
 ## How does Function Calling work in LLMs?
 
 In this blog, we will learn about how Function Calling works in LLMs. We will see what it is, why we need it, the key insight behind it, and how it powers AI agents and assistants step by step.
