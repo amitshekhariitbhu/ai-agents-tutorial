@@ -90,6 +90,24 @@ Let's get started: [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-ag
 
 ---
 
+## AI Agent vs Chatbot
+
+In this blog, we will learn about AI Agent vs Chatbot. We will also see what a chatbot is, how rule-based and LLM-based chatbots work, what an AI Agent is, how a chatbot and an AI Agent handle the same customer request, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- What is a chatbot?
+- Rule-based chatbots
+- LLM-based chatbots
+- What is an AI Agent?
+- The same request: chatbot vs AI Agent
+- AI Agent vs Chatbot
+- When to use which one?
+
+Let's get started: [AI Agent vs Chatbot](https://outcomeschool.com/blog/ai-agent-vs-chatbot)
+
+---
+
 ## How does Function Calling work in LLMs?
 
 In this blog, we will learn about how Function Calling works in LLMs. We will see what it is, why we need it, the key insight behind it, and how it powers AI agents and assistants step by step.
