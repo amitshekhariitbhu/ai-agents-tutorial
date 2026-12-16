@@ -108,6 +108,24 @@ Let's get started: [AI Agent vs Chatbot](https://outcomeschool.com/blog/ai-agent
 
 ---
 
+## AI Agent vs Agentic AI
+
+In this blog, we will learn about AI Agent vs Agentic AI. We will also see what an AI Agent is, how it works, what Agentic AI is, how many agents work together inside it, the same problem solved with both, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- What is an AI Agent?
+- How does an AI Agent work?
+- What is Agentic AI?
+- How does Agentic AI work?
+- The same problem with both
+- AI Agent vs Agentic AI
+- When to use which one
+
+Let's get started: [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai)
+
+---
+
 ## How does Function Calling work in LLMs?
 
 In this blog, we will learn about how Function Calling works in LLMs. We will see what it is, why we need it, the key insight behind it, and how it powers AI agents and assistants step by step.
