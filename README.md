@@ -126,6 +126,24 @@ Let's get started: [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-ag
 
 ---
 
+## What is an Agentic Workflow? AI Agent vs Workflow Explained
+
+In this blog, we will learn about the Agentic Workflow. We will also see how a single LLM call differs from a multi-step system, what a workflow is, what an AI Agent is, the common workflow patterns, how AI Agent vs Workflow differ, and when to use which one.
+
+We will cover the following:
+
+- From a single LLM call to many steps
+- What is an Agentic Workflow?
+- What is a Workflow?
+- Common workflow patterns
+- What is an AI Agent?
+- AI Agent vs Workflow
+- When to use which one?
+
+Let's get started: [What is an Agentic Workflow? AI Agent vs Workflow Explained](https://outcomeschool.com/blog/agentic-workflow)
+
+---
+
 ## How does Function Calling work in LLMs?
 
 In this blog, we will learn about how Function Calling works in LLMs. We will see what it is, why we need it, the key insight behind it, and how it powers AI agents and assistants step by step.
