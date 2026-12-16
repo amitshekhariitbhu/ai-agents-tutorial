@@ -601,6 +601,24 @@ Let's get started: [How does LangGraph work?](https://outcomeschool.com/blog/how
 
 ---
 
+## LangChain vs LangGraph vs LangSmith
+
+In this blog, we will learn about LangChain vs LangGraph vs LangSmith. We will also see the problem each one solves, how LangChain connects the building blocks, how LangGraph controls an agent with nodes, edges, and state, how LangSmith shows us what is happening inside, how the three work together, and when to use which one.
+
+We will cover the following:
+
+- The problem: building an LLM application from scratch
+- What is LangChain?
+- What is LangGraph?
+- What is LangSmith?
+- How do the three work together?
+- LangChain vs LangGraph vs LangSmith
+- When to use which one
+
+Let's get started: [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
+
+---
+
 ## How do Human-in-the-Loop agents work?
 
 In this blog, we will learn about how Human-in-the-Loop agents work. We will also see why a fully automatic agent is risky, the points where a human can step in, how an agent pauses and continues after the human replies, how to decide which actions need a human, and where this approach works well and where it slows us down.
