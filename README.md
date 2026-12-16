@@ -418,6 +418,25 @@ Let's get started: [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
 
 ---
 
+## What is an MCP Server and How Do You Build One?
+
+In this blog, we will learn about MCP Servers and how to build one. We will also see the problem that MCP solves, how the host, the client, and the server work together, what tools, resources, and prompts are, what happens step by step when the LLM uses a tool, and how to build, test, and connect our own MCP Server in Python.
+
+We will cover the following:
+
+- The problem: every AI app connects to every tool differently
+- What is MCP?
+- What is an MCP Server?
+- Host, Client, and Server
+- What can an MCP Server offer?
+- What happens when the LLM uses a tool?
+- Building an MCP Server in Python
+- Testing and connecting our MCP Server
+
+Let's get started: [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
+
+---
+
 ## AI Orchestration
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from AI Agents, and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
