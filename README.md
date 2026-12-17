@@ -455,6 +455,25 @@ Let's get started: [What is an MCP Server and How Do You Build One?](https://out
 
 ---
 
+## MCP vs CLI
+
+In this blog, we will learn about MCP vs CLI. We will also see what each one is, how an AI agent uses tools through MCP, how an AI agent uses tools through a CLI, the same task done both ways, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- How does an AI agent use tools?
+- What is a CLI?
+- How does an AI agent use a CLI?
+- What is MCP?
+- How does an AI agent use MCP?
+- The same task done both ways
+- MCP vs CLI
+- When to use which one?
+
+Let's get started: [MCP vs CLI](https://outcomeschool.com/blog/mcp-vs-cli)
+
+---
+
 ## AI Orchestration
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from AI Agents, and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
