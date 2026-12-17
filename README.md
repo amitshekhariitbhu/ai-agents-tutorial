@@ -832,6 +832,24 @@ Let's get started: [What are Agent Skills?](https://outcomeschool.com/blog/what-
 
 ---
 
+## MCP vs Agent Skills
+
+In this blog, we will learn about MCP vs Agent Skills. We will also see what MCP is and how it connects an agent to tools, what an Agent Skill is and how it is loaded only when needed, the same task built with both, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- The two problems of an AI agent
+- What is MCP?
+- What is an Agent Skill?
+- How does an agent load a skill?
+- The same task with both
+- MCP vs Agent Skills
+- When to use which one?
+
+Let's get started: [MCP vs Agent Skills](https://outcomeschool.com/blog/mcp-vs-agent-skills)
+
+---
+
 ## Design a Real-Time Voice AI Agent
 
 In this blog, we will learn about how to design a Real-Time Voice AI Agent, a system that listens to a person speaking, understands what they said, thinks about it, takes actions if needed, and talks back in a natural human-like voice, all within a fraction of a second. We will also see why voice is much harder than a text chatbot, the two big ways to build it (the cascaded pipeline of Speech-to-Text, LLM, and Text-to-Speech versus the end-to-end Speech-to-Speech model), how the agent knows when the user has stopped talking, how we handle interruptions, how tools and memory fit in, how we scale it to thousands of calls, the edge cases that break a voice agent in production, the pros and cons of every approach, and when to use which one.
