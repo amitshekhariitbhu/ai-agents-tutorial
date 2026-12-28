@@ -718,6 +718,28 @@ Let's get started: [How do Human-in-the-Loop agents work?](https://outcomeschool
 
 ---
 
+## What is Durable Execution for AI Agents?
+
+In this blog, we will learn about durable execution for AI agents. We will also see why agents lose their work when they crash, how durable execution saves and replays the steps with a small Python example, how it handles retries and long waits, why a step must be safe to run twice, and when to use it.
+
+We will cover the following:
+
+- The problem: a crash in the middle
+- What is durable execution?
+- How does durable execution work?
+- Let's build a small version in Python
+- Why must the workflow code be deterministic?
+- Retries: handling a step that fails
+- Why must a step be safe to run twice?
+- Waiting for a human without holding a server
+- Durable execution vs saving the chat history
+- Tools for durable execution
+- When to use durable execution
+
+Let's get started: [What is Durable Execution for AI Agents?](https://outcomeschool.com/blog/durable-execution-for-ai-agents)
+
+---
+
 ## How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained
 
 In this blog, we will learn about how we secure AI Agents. We will also see what an AI Agent is and why it creates new security risks, what prompt injection is, how tool poisoning hides attacks inside tool descriptions, how least privilege and sandboxing limit the damage, when to ask a human for approval, and how all these defenses work together.
