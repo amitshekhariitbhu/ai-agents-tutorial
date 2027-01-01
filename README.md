@@ -828,6 +828,26 @@ Let's get started: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent
 
 ---
 
+## What is SWE-bench and How Does It Work?
+
+In this blog, we will learn about SWE-bench. We will also see how its tasks are built from GitHub, how one task looks, how the tests decide pass or fail, how to read a score, the different versions such as Verified and Pro, and its limitations.
+
+We will cover the following:
+
+- Why do we need SWE-bench?
+- What is SWE-bench?
+- How are the tasks built?
+- How does one task look?
+- How does the evaluation work?
+- A score belongs to the model and its scaffold
+- The different versions of SWE-bench
+- Limitations of SWE-bench
+- How to use SWE-bench scores
+
+Let's get started: [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
+
+---
+
 ## Decoding Sakana Fugu Technical Report
 
 In this blog, we are going to learn about Sakana Fugu, a family of AI models that work like a conductor for a team of other AI models.
